@@ -11,9 +11,6 @@ Independent security researcher and developer focused on Android static analysis
 - **Low-Level Programming & Data Indexing:** Working with C++ memory management, pointers, high-throughput binary file processing, and SQLite (FTS5) full-text indexing.
 - **Backend & Web Security:** Developing lightweight APIs with Python and FastAPI, alongside studying web application vulnerabilities and defensive controls.
 
-### Featured Project
-
-- **[DexSect](https://github.com/moAbdulqader/dexsect)** — Modular Android unpacking, 152-item catalog static inspection, SQLite + FTS5 querying, and multilingual reporting toolkit built with zero mandatory external Python dependencies.
 
 ### Technical Stack
 
